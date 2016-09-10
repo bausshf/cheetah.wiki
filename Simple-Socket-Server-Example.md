@@ -11,7 +11,7 @@ shared static this() {
   // Creates a server listening at 127.0.0.1:8899
   auto server = new SocketServer!Client("127.0.0.1", 8899);
 
-  // Attachs events to the server
+  // Attaches events to the server
   server.attach(SocketEventType.connect, new SocketEvent!Client(&onConnect));
   server.attach(SocketEventType.receive, [
     new SocketEvent!Client(&onReceiveHead),
